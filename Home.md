@@ -1,1 +1,3 @@
-Welcome to the psychec wiki!
+# Wiki of The Psyche C Project #
+
+
