@@ -1,1 +1,0 @@
-Leandro T. C. Melo
