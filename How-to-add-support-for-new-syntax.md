@@ -10,3 +10,8 @@
 - **Phrase structure grammar**  
     1. Add a new enumerator that identifies the new _node_ kind to the `SyntaxKind` enumeration in the file [SyntaxKind.h](https://github.com/ltcmelo/psychec/blob/master/C/syntax/SyntaxKind.h).
     2. Add a `case` for the new _node_ kind to the `to_string` function in the file [SyntaxNode.cpp](https://github.com/ltcmelo/psychec/blob/master/C/syntax/SyntaxToken.cpp).
+    3. Identify, for the class that will represent the new _node_ kind, the appropriate `AST_`-prefixed macro in the file [SyntaxNodes.h](https://github.com/ltcmelo/psychec/blob/master/C/syntax/SyntaxNodes.h).
+    4. Add a new class to represent the new _node_ kind in one of the files [SyntaxNodes_Common.h](https://github.com/ltcmelo/psychec/blob/master/C/syntax/SyntaxNodes_Common.h), [SyntaxNodes_Declarations.h](https://github.com/ltcmelo/psychec/blob/master/C/syntax/SyntaxNodes_Declarations.h), [SyntaxNodes_Expressions.h](https://github.com/ltcmelo/psychec/blob/master/C/syntax/SyntaxNodes_Expressions.h), or [SyntaxNodes_Statements.h](https://github.com/ltcmelo/psychec/blob/master/C/syntax/SyntaxNodes_Statements.h).
+    5. Add two cast-like `as_`-prefixed methods (a `const` and a non-`const`) for the new _node_ kind in the file [SyntaxNode.h](https://github.com/ltcmelo/psychec/blob/master/C/syntax/SyntaxNode.h).
+    6. Add a `visit`-prefixed methods for the new _node_ kind in the file [SyntaxVisitor.h](https://github.com/ltcmelo/psychec/blob/master/C/syntax/SyntaxVisitor.h).
+    7. Add a rewriter for the new _node_ kind in the file [SyntaxDumper.h](https://github.com/ltcmelo/psychec/blob/master/C/syntax/SyntaxDumper.h).
