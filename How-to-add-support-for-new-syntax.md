@@ -15,3 +15,6 @@
     5. Add two cast-like `as_`-prefixed methods (a `const` and a non-`const`) for the new _node_ kind in the file [SyntaxNode.h](https://github.com/ltcmelo/psychec/blob/master/C/syntax/SyntaxNode.h).
     6. Add a `visit`-prefixed methods for the new _node_ kind in the file [SyntaxVisitor.h](https://github.com/ltcmelo/psychec/blob/master/C/syntax/SyntaxVisitor.h).
     7. Add a rewriter for the new _node_ kind in the file [SyntaxDumper.h](https://github.com/ltcmelo/psychec/blob/master/C/syntax/SyntaxDumper.h).
+
+- **Lists**  
+    1. Add a new `typedef` the file [Fwds.h](https://github.com/ltcmelo/psychec/blob/master/C/Fwds.h).
